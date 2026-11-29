@@ -1,5 +1,6 @@
 [
   {
+    "incident_id": "FS-2026-0246",
     "restaurant_name": "Classic Abhiruchi Multi-Cuisine Family Restaurant",
     "location": "Vavilalapalli",
     "city": "Karimnagar",
@@ -16,9 +17,8 @@
     "source_name": "The Hindu",
     "source_type": "News",
     "source_url": "https://www.thehindu.com/news/national/telangana/tg-safe-suspends-fssai-licence-of-classic-abhiruchi-restaurant-in-karimnagar/article71751266.ece",
-    "last_updated": "2026-11-28",
     "evidence_excerpt": "\"ALL Remove The Food Safety and Standards Authority of India (FSSAI) licence of Classic Abhiruchi Multi-Cuisine Family Restaurant at Vavilalapalli in Karimnagar was suspended by the Telangana Standards Authority for Food and Essential Drugs (TG SAFE) for food safety and\"",
-    "incident_id": "FS-2026-0246"
+    "last_updated": "2026-11-28"
   },
   {
     "incident_id": "FS-2026-0235",
@@ -565,6 +565,27 @@
     "source_url": "https://www.indiatoday.in/cities/pune/story/pune-vaishali-roopali-restaurants-licences-suspended-after-maharashtra-fda-raids-3038707-2026-11-14",
     "evidence_excerpt": "\"toilet: Licences of two popular Pune restaurants suspended During a raid on Friday, November 13, at Pune's Vaishali restaurant, Maharashtra FDA inspectors allegedly found a tawa, used in making dosa and uttapam, kept near a men's washroom.\"",
     "last_updated": "2026-11-24"
+  },
+  {
+    "restaurant_name": "Rebel Foods (Behrouz and Faasos)",
+    "location": "Serilingampally",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "date_reported": "2026-11-10",
+    "date_inspection": "2026-11-10",
+    "authority": "Telangana Standards Authority for Food and Essential Drugs (TG SAFE)",
+    "finding": "Findings for this establishment were not itemised in the report.",
+    "finding_categories": "",
+    "action_taken": "Show-cause notice issued",
+    "samples_collected": "",
+    "closure_status": "Not reported",
+    "verification_status": "Auto-extracted (rule-based) from news report — not reviewed",
+    "source_name": "Hyderabad Mail",
+    "source_type": "Other",
+    "source_url": "https://hyderabadmail.com/tg-safe-hyderabad-food-inspections-eight-licences-suspended/",
+    "last_updated": "2026-11-29",
+    "evidence_excerpt": "\"Prism Hospitality Services Pvt Ltd in Miyapur, Ghar the Cloud Kitchen in Kokapet, Rebel Foods (Behrouz and Faasos) in Serilingampally, Rebel Foods in Shaikpet, Curefoods India Pvt Ltd in Kompally, Scuzi Hospitality Pvt Ltd in Madhapur, Sri Kakatiya Deluxe Mess\"",
+    "incident_id": "FS-2026-0247"
   },
   {
     "incident_id": "FS-2026-0219",

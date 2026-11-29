@@ -96,6 +96,18 @@
     "processed": "2026-11-01",
     "records": 15
   },
+  "https://hyderabadmail.com/tg-safe-hyderabad-food-inspections-eight-licences-suspended/": {
+    "processed": "2026-11-29",
+    "records": 1,
+    "skipped": [
+      "already recorded: 'Prism Hospitality Services Pvt Ltd'",
+      "already recorded: 'Ghar the Cloud Kitchen'",
+      "already recorded: 'Rebel Foods'",
+      "already recorded: 'Scuzi Hospitality Pvt Ltd'",
+      "already recorded: 'Sri Kakatiya Deluxe Mess'",
+      "already recorded: 'FA Gifts Pvt Ltd'"
+    ]
+  },
   "https://hyderabadmail.com/tg-safe-suspends-14-hyderabad-food-outlet-licences/": {
     "processed": "2026-11-01",
     "records": 6,
