@@ -2205,6 +2205,27 @@
     "last_updated": "2026-11-08"
   },
   {
+    "incident_id": "FS-06E05465E5",
+    "restaurant_name": "Mumbai FDA Raid: Food Safety Department Suspends Licence of ISKCON's Govinda's Restaurant, 2 Others in Juhu",
+    "location": "",
+    "city": "",
+    "state": "",
+    "date_reported": "2026-09-09",
+    "date_inspection": "",
+    "authority": "",
+    "finding": "Mumbai FDA Raid: Food Safety Department Suspends Licence of ISKCON's Govinda's Restaurant, 2 Others in Juhu - Lokmat Times",
+    "finding_categories": "Pest infestation; Expired food; Cross-contamination / segregation; Water / ice safety; Poor hygiene / sanitation; Equipment / premises; Food-handler hygiene; Licensing / registration; Storage / packaging",
+    "action_taken": "closed; inspection; raid",
+    "samples_collected": "",
+    "closure_status": "",
+    "verification_status": "News report — corroboration recommended",
+    "source_name": "Lokmat Times",
+    "source_type": "Other",
+    "source_url": "https://www.lokmattimes.com/mumbai/mumbai-fda-raid-food-safety-department-suspends-licence-of-iscons-govindas-restaurant-2-others-in-juhu-a517/",
+    "evidence_excerpt": "Mumbai FDA Raid: Food Safety Department Suspends Licence of ISKCON's Govinda's Restaurant, 2 Others in Juhu - www.lokmattimes.com City Marathi | Hindi Download App Epaper FOLLOW US : Home City Latest News Cricket LT Premium National International Maharashtra Opinions Chhatrapati Sambhajinagar Nagpur Entertainment Photos Business Technology Sports Lifestyle Social Viral Lokmat Games Health City Home Latest SHORTS National International Cricket Maharashtra Mumbai Entertainment Chhatrapati Sambhajinagar LT Premium Trending Topics : Bigg Boss 20 Diwali Cockroach Janta Party Stock Market News Maharashtra News Mumbai Local Home Mumbai Mumbai FDA Raid: Food Safety Department Suspends Licence of ISK",
+    "last_updated": "2026-12-03"
+  },
+  {
     "incident_id": "FS-05B39513E9",
     "restaurant_name": "Raids, shutdowns, warning labels",
     "location": "",
