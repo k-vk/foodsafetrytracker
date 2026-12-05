@@ -52,6 +52,10 @@
       "already recorded: 'Rebel Foods Behrouz Biryani outlet'"
     ]
   },
+  "https://gulfnews.com/entertainment/bollywood/mumbai-cafes-linked-to-bollywood-stars-malaika-arora-karan-johar-face-hygiene-action-1.500771952": {
+    "processed": "2026-12-05",
+    "records": 3
+  },
   "https://hospitality.economictimes.indiatimes.com/news/operations/food-and-beverages/food-companies-quick-commerce-platforms-face-stricter-fssai-checks-higher-compliance-costs-jefferies/134958720": {
     "processed": "2026-11-01",
     "records": 0
@@ -264,6 +268,10 @@
     "processed": "2026-11-11",
     "records": 0
   },
+  "https://www.bhaskarenglish.in/business/news/mumbai-fda-suspends-neuma-scarlett-house-license-hygiene-violations-139891660.html": {
+    "processed": "2026-12-05",
+    "records": 1
+  },
   "https://www.business-standard.com/industry/news/fssai-asks-states-to-step-up-food-inspections-ahead-of-festival-season-126100501240_1.html": {
     "processed": "2026-11-01",
     "records": 0
@@ -360,6 +368,10 @@
       "already recorded: 'Lawazat Hyderabad Wala Restaurant'",
       "already recorded: 'Prince Arabian Restaurant'"
     ]
+  },
+  "https://www.thedailyjagran.com/india/news/mumbai-fda-suspends-fssai-licences-of-karan-johar-and-malaika-aroras-restaurants-in-mumbai-over-hygiene-violations-10338757": {
+    "processed": "2026-12-05",
+    "records": 1
   },
   "https://www.thehindu.com/news/cities/Hyderabad/fssai-licences-of-four-restaurants-in-hyderabad-suspended-over-food-safety-violations/article71716456.ece": {
     "processed": "2026-11-19",
@@ -478,6 +490,10 @@
   "https://www.thehindu.com/news/national/telangana/tg-safe-suspends-fssai-licence-of-classic-abhiruchi-restaurant-in-karimnagar/article71751266.ece": {
     "processed": "2026-11-28",
     "records": 1
+  },
+  "https://www.theweek.in/news/entertainment/2026/12/05/maharashtra-fda-suspends-malaika-arora-karan-johar-food-business-licence.html": {
+    "processed": "2026-12-05",
+    "records": 0
   },
   "https://www.timesnownews.com/business-economy/industry/150-notices-new-labelling-rules-why-fssais-crackdown-has-food-companies-on-alert-article-156344010": {
     "processed": "2026-11-01",

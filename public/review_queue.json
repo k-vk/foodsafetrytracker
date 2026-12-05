@@ -1,5 +1,26 @@
 [
   {
+    "incident_id": "FS-F6D015C4D5",
+    "restaurant_name": "Food safety issue: Maharashtra FDA suspends licence of restaurants owned by Karan Johar and Malaika Arora; wider crackdown includes canteens and warehouses",
+    "location": "",
+    "city": "",
+    "state": "",
+    "date_reported": "2026-12-05",
+    "date_inspection": "",
+    "authority": "",
+    "finding": "Food safety issue: Maharashtra FDA suspends licence of restaurants owned by Karan Johar and Malaika Arora; wider crackdown includes canteens and warehouses - The Week",
+    "finding_categories": "Water / ice safety; Licensing / registration",
+    "action_taken": "",
+    "samples_collected": "",
+    "closure_status": "",
+    "verification_status": "News report — corroboration recommended",
+    "source_name": "The Week",
+    "source_type": "Other",
+    "source_url": "https://www.theweek.in/news/entertainment/2026/12/05/maharashtra-fda-suspends-malaika-arora-karan-johar-food-business-licence.html",
+    "evidence_excerpt": "Access Denied Access Denied You don't have permission to access \"http://www.theweek.in/news/entertainment/2026/12/05/maharashtra-fda-suspends-malaika-arora-karan-johar-food-business-licence.html\" on this server. Reference #18.50a7cb17.1796468422.a9f747e3 https://errors.edgesuite.net/18.50a7cb17.1796468422.a9f747e3",
+    "last_updated": "2026-12-05"
+  },
+  {
     "incident_id": "FS-106EC54D37",
     "restaurant_name": "Food safety officials close Salt Lake restaurant over rotten food",
     "location": "",
