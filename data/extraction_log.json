@@ -256,6 +256,13 @@
     "processed": "2026-11-01",
     "records": 4
   },
+  "https://timesofindia.indiatimes.com/city/mumbai/rats-cockroaches-worms-fda-action-against-karan-johars-neuma-malaika-aroras-scarlett-house-fssai-licences-suspended/articleshow/136470509.cms": {
+    "processed": "2026-12-06",
+    "records": 1,
+    "skipped": [
+      "already recorded: 'Scarlett House'"
+    ]
+  },
   "https://timesofindia.indiatimes.com/city/patna/city-restaurant-shut-licence-suspended-over-hygiene-lapses/amp_articleshow/136167468.cms": {
     "processed": "2026-11-28",
     "records": 0
@@ -331,6 +338,10 @@
   "https://www.newindianexpress.com/states/telangana/2026/Oct/14/four-hyderabad-eateries-ordered-to-close-down-over-hygiene-violations": {
     "processed": "2026-11-01",
     "records": 4
+  },
+  "https://www.newsx.com/entertainment/rats-cockroaches-worms-found-fda-suspends-food-licences-of-karan-johars-neuma-malaika-aroras-scarlett-house-what-did-tukaram-mundhes-team-uncover-297113/": {
+    "processed": "2026-12-06",
+    "records": 0
   },
   "https://www.siasat.com/hotel-nayaab-among-14-eateries-to-shut-after-food-safety-raid-3567659/": {
     "processed": "2026-11-01",
