@@ -39,6 +39,14 @@
     "processed": "2026-11-26",
     "records": 0
   },
+  "https://english.mathrubhumi.com/amp/news/india/mumbai-leopold-cafe-food-licence-suspended-hygiene-violations-b1ju9mux": {
+    "processed": "2026-12-08",
+    "records": 0,
+    "skipped": [
+      "already recorded: '07 December 2026'",
+      "already recorded: \"Mumbai's iconic Leopold Cafe\""
+    ]
+  },
   "https://english.mathrubhumi.com/news/india/mumbai-leopold-cafe-food-licence-suspended-hygiene-violations-b1ju9mux": {
     "processed": "2026-12-07",
     "records": 2
@@ -192,6 +200,14 @@
     "processed": "2026-11-01",
     "records": 0
   },
+  "https://newskarnataka.com/india/tukaram-mundhes-fda-crackdown-hits-mumbai-eateries/08122026/": {
+    "processed": "2026-12-08",
+    "records": 0,
+    "skipped": [
+      "already recorded: 'Neuma'",
+      "already recorded: 'Scarlett House Cafe'"
+    ]
+  },
   "https://openthemagazine.com/india/chhattisgarh-restaurant-staff-wash-utensils-in-bathroom-sadly-not-the-first-food-hygiene-scare-in-india-in-2026": {
     "processed": "2026-11-01",
     "records": 0
@@ -227,6 +243,14 @@
   "https://the420.in/delhi-high-court-fake-paneer-pil-fssai-hotels/": {
     "processed": "2026-11-06",
     "records": 0
+  },
+  "https://theopenpress.in/article/leopold-cafe-licence-suspended-mumbai-fda-hygiene-violations": {
+    "processed": "2026-12-08",
+    "records": 3,
+    "skipped": [
+      "already recorded: 'Neuma'",
+      "already recorded: 'Scarlett House Cafe'"
+    ]
   },
   "https://thesouthfirst.com/telangana/cockroaches-and-rotten-vegetables-seven-highway-eateries-shut-down-in-telangana/": {
     "processed": "2026-11-01",
@@ -335,6 +359,10 @@
       "already recorded: 'Hotel Nayaab'",
       "already recorded: 'Shah Ghouse Cafe'"
     ]
+  },
+  "https://www.livemint.com/news/india/mumbais-155-year-old-leopold-cafe-faces-suspension-of-licence-after-hygiene-violations-report-heres-what-happened-11796643414150.html": {
+    "processed": "2026-12-08",
+    "records": 2
   },
   "https://www.mid-day.com/mumbai/mumbai-news/article/mumbai-fda-suspends-licences-of-10-food-establishments-over-alleged-hygiene-violations-23654265": {
     "processed": "2026-11-01",
