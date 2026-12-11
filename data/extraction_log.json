@@ -307,6 +307,14 @@
     "processed": "2026-11-26",
     "records": 0
   },
+  "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/gauri-khans-mumbai-restaurant-toriis-licence-suspended-fda-cites-food-safety-and-hygiene-violations-reports/articleshow/136640391.cms": {
+    "processed": "2026-12-11",
+    "records": 8,
+    "skipped": [
+      "already recorded: '2026'",
+      "already recorded: 'Scarlett House Cafe LLP'"
+    ]
+  },
   "https://urbanacres.in/cockroach-allegedly-found-in-dosa-at-delhi-restaurant-fssai-tagged/": {
     "processed": "2026-11-11",
     "records": 0
