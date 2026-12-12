@@ -272,6 +272,14 @@
     "processed": "2026-11-09",
     "records": 0
   },
+  "https://timesofindia.indiatimes.com/city/hyderabad/cockroaches-clogged-drains-found-at-eateries-in-food-safety-drive-in-hyderabad-fssai-licences-of-four-eateries-suspended/articleshow/135969478.cms": {
+    "processed": "2026-12-12",
+    "records": 0,
+    "skipped": [
+      "already recorded: 'Alpha Hotel'",
+      "already recorded: 'Stores and Lodge'"
+    ]
+  },
   "https://timesofindia.indiatimes.com/city/hyderabad/fssai-flags-misleading-heart-health-claims-on-rice-bran-oil-bigbasket-flipkart-face-notices/articleshow/134995502.cms": {
     "processed": "2026-11-01",
     "records": 0
