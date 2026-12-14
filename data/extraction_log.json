@@ -220,6 +220,10 @@
     "processed": "2026-11-01",
     "records": 0
   },
+  "https://retail.economictimes.indiatimes.com/news/food-entertainment/food-services/delhi-govt-cancels-fssai-licences-of-2-establishments-for-violating-food-safety-norms/136714024": {
+    "processed": "2026-12-14",
+    "records": 0
+  },
   "https://retail.economictimes.indiatimes.com/news/food-entertainment/food-services/food-companies-quick-commerce-platforms-face-stricter-fssai-checks-higher-compliance-costs-jefferies/134960001": {
     "processed": "2026-11-01",
     "records": 0
@@ -335,6 +339,10 @@
     "processed": "2026-12-05",
     "records": 1
   },
+  "https://www.business-standard.com/india-news/delhi-suspends-fssai-licenses-of-2-food-establishments-after-inspections-126121400298_1.html": {
+    "processed": "2026-12-14",
+    "records": 0
+  },
   "https://www.business-standard.com/industry/news/fssai-asks-states-to-step-up-food-inspections-ahead-of-festival-season-126100501240_1.html": {
     "processed": "2026-11-01",
     "records": 0
@@ -369,6 +377,10 @@
   },
   "https://www.indiatoday.in/trending-news/story/chhattisgarh-eatery-staff-wash-utensils-on-bathroom-floor-manager-cites-emergency-3010412-2026-10-06": {
     "processed": "2026-11-01",
+    "records": 0
+  },
+  "https://www.inventiva.co.in/trends/top-10-best-fssai-registration-services-in-india-in-2027/": {
+    "processed": "2026-12-14",
     "records": 0
   },
   "https://www.livemint.com/news/india/fssai-suspends-licences-of-hotel-nayaab-13-other-restaurants-in-hyderabad-taj-falaknuma-served-notices-full-list-11793537988441.html": {
@@ -467,6 +479,10 @@
       "already recorded: 'Taiba Bakery'"
     ]
   },
+  "https://www.thehindu.com/news/cities/Hyderabad/fssai-licences-suspended-of-two-karachi-bakery-units-in-hyderabad-four-meat-outlets-over-food-safety-violations/article71721101.ece": {
+    "processed": "2026-12-14",
+    "records": 3
+  },
   "https://www.thehindu.com/news/cities/Hyderabad/fssai-licenses-of-eight-cloud-kitchens-cancelled-in-hyderabad-after-food-safety-inspections-uncover-hygiene-violations/article71686496.ece": {
     "processed": "2026-11-11",
     "records": 11,
@@ -500,6 +516,10 @@
   },
   "https://www.thehindu.com/news/national/fssai-seizes-3280-tonne-food-items-cancels-52-licences-in-nationwide-inspection-drive/article71680460.ece": {
     "processed": "2026-11-12",
+    "records": 0
+  },
+  "https://www.thehindu.com/news/national/fssai-suspends-licences-of-5-nutraceutical-health-product-manufacturers/article71734603.ece": {
+    "processed": "2026-12-14",
     "records": 0
   },
   "https://www.thehindu.com/news/national/telangana/four-food-establishments-shut-fssai-licences-of-13-others-suspended-in-telanganas-nizamabad/article71664944.ece": {

@@ -1,5 +1,6 @@
 [
   {
+    "incident_id": "FS-2026-0297",
     "restaurant_name": "Mehrauli",
     "location": "",
     "city": "Delhi",
@@ -16,11 +17,11 @@
     "source_name": "The Hindu",
     "source_type": "News",
     "source_url": "https://www.thehindu.com/news/cities/Delhi/delhi-wedding-venues-food-inspection-two-fssai-licences-suspended/article71810651.ece",
-    "last_updated": "2026-12-13",
     "evidence_excerpt": "\"Road Industrial Area; M/s Ocean Pearl Hotels Pvt. Ltd. in Fatehpur Beri, Asola, Mehrauli; and M/s Abhir Banquet (G-Tech Electronics) in Jhilmil Industrial Area.\"",
-    "incident_id": "FS-2026-0297"
+    "last_updated": "2026-12-13"
   },
   {
+    "incident_id": "FS-2026-0296",
     "restaurant_name": "Asola",
     "location": "",
     "city": "Delhi",
@@ -37,11 +38,11 @@
     "source_name": "The Hindu",
     "source_type": "News",
     "source_url": "https://www.thehindu.com/news/cities/Delhi/delhi-wedding-venues-food-inspection-two-fssai-licences-suspended/article71810651.ece",
-    "last_updated": "2026-12-13",
     "evidence_excerpt": "\"Lawrence Road Industrial Area; M/s Ocean Pearl Hotels Pvt. Ltd. in Fatehpur Beri, Asola, Mehrauli; and M/s Abhir Banquet (G-Tech Electronics) in Jhilmil Industrial Area.\"",
-    "incident_id": "FS-2026-0296"
+    "last_updated": "2026-12-13"
   },
   {
+    "incident_id": "FS-2026-0295",
     "restaurant_name": "Ocean Pearl Hotels Pvt. Ltd.",
     "location": "Fatehpur Beri",
     "city": "Delhi",
@@ -58,11 +59,11 @@
     "source_name": "The Hindu",
     "source_type": "News",
     "source_url": "https://www.thehindu.com/news/cities/Delhi/delhi-wedding-venues-food-inspection-two-fssai-licences-suspended/article71810651.ece",
-    "last_updated": "2026-12-13",
     "evidence_excerpt": "\"unit of Seven Seas Kitchen Pvt. Ltd. in Lawrence Road Industrial Area; M/s Ocean Pearl Hotels Pvt. Ltd. in Fatehpur Beri, Asola, Mehrauli; and M/s Abhir Banquet (G-Tech Electronics) in Jhilmil Industrial Area.\"",
-    "incident_id": "FS-2026-0295"
+    "last_updated": "2026-12-13"
   },
   {
+    "incident_id": "FS-2026-0294",
     "restaurant_name": "Curry Nama",
     "location": "",
     "city": "Delhi",
@@ -79,11 +80,11 @@
     "source_name": "The Hindu",
     "source_type": "News",
     "source_url": "https://www.thehindu.com/news/cities/Delhi/delhi-wedding-venues-food-inspection-two-fssai-licences-suspended/article71810651.ece",
-    "last_updated": "2026-12-13",
     "evidence_excerpt": "\"Show-cause notices proposing licence cancellation were issued to M/s Curry Nama, a unit of Seven Seas Kitchen Pvt. Ltd. in Lawrence Road Industrial Area; M/s Ocean Pearl Hotels Pvt. Ltd. in Fatehpur Beri, Asola, Mehrauli; and M/s Abhir Banquet (G-Tech\"",
-    "incident_id": "FS-2026-0294"
+    "last_updated": "2026-12-13"
   },
   {
+    "incident_id": "FS-2026-0293",
     "restaurant_name": "Radiance Motel",
     "location": "Satbari village, Mehrauli",
     "city": "Delhi",
@@ -100,9 +101,8 @@
     "source_name": "The Hindu",
     "source_type": "News",
     "source_url": "https://www.thehindu.com/news/cities/Delhi/delhi-wedding-venues-food-inspection-two-fssai-licences-suspended/article71810651.ece",
-    "last_updated": "2026-12-13",
     "evidence_excerpt": "\"The licences of M/s Radiance Motel in Satbari village, Mehrauli, and M/s The Grand Horizon on Shivaji Marg, Najafgarh Road, a unit of KRK Hospitality, were suspended.\"",
-    "incident_id": "FS-2026-0293"
+    "last_updated": "2026-12-13"
   },
   {
     "incident_id": "FS-2026-0292",
@@ -1216,6 +1216,69 @@
     "source_url": "https://www.thehindu.com/news/cities/Hyderabad/telangana-safe-suspends-fssai-licences-of-four-hyderabad-eateries-over-food-safety-violations/article71727546.ece",
     "evidence_excerpt": "\"An improvement notice will be issued to Mehfil Restaurant in Balkampet, directing it to rectify the lapses identified during the inspection.\"",
     "last_updated": "2026-11-21"
+  },
+  {
+    "restaurant_name": "Protein Foods",
+    "location": "SP Road",
+    "city": "Secunderabad",
+    "state": "Telangana",
+    "date_reported": "2026-11-20",
+    "date_inspection": "2026-11-19",
+    "authority": "Telangana Standards Authority for Food and Essential Drugs (TG SAFE)",
+    "finding": "Findings for this establishment were not itemised in the report.",
+    "finding_categories": "",
+    "action_taken": "Ordered to stop operations",
+    "samples_collected": "",
+    "closure_status": "Not reported",
+    "verification_status": "Auto-extracted (rule-based) from news report — not reviewed",
+    "source_name": "The Hindu",
+    "source_type": "News",
+    "source_url": "https://www.thehindu.com/news/cities/Hyderabad/fssai-licences-suspended-of-two-karachi-bakery-units-in-hyderabad-four-meat-outlets-over-food-safety-violations/article71721101.ece",
+    "last_updated": "2026-12-14",
+    "evidence_excerpt": "\"Salman KGN Poultry and New Decent Meat Chicken and Fish Shop at Erragadda, Protein Foods on SP Road in Secunderabad and AP Fisheries Fish Stall at Goutham Nagar Road in Malkajgiri.\"",
+    "incident_id": "FS-2026-0300"
+  },
+  {
+    "restaurant_name": "Punjab Fish Company",
+    "location": "",
+    "city": "Secunderabad",
+    "state": "Telangana",
+    "date_reported": "2026-11-20",
+    "date_inspection": "2026-11-19",
+    "authority": "Telangana Standards Authority for Food and Essential Drugs (TG SAFE)",
+    "finding": "Findings for this establishment were not itemised in the report.",
+    "finding_categories": "",
+    "action_taken": "FSSAI licence suspended",
+    "samples_collected": "",
+    "closure_status": "Not reported",
+    "verification_status": "Auto-extracted (rule-based) from news report — not reviewed",
+    "source_name": "The Hindu",
+    "source_type": "News",
+    "source_url": "https://www.thehindu.com/news/cities/Hyderabad/fssai-licences-suspended-of-two-karachi-bakery-units-in-hyderabad-four-meat-outlets-over-food-safety-violations/article71721101.ece",
+    "last_updated": "2026-12-14",
+    "evidence_excerpt": "\"The establishments include Karachi INC in Srinagar Colony, Karachi Bakery Pearl Private Limited at Gaganpahad, Watan Traders in Musheerabad, Punjab Fish Company in Secunderabad, Hi Protein on SD Road and SM SEA Corporation in Uppal.\"",
+    "incident_id": "FS-2026-0299"
+  },
+  {
+    "restaurant_name": "Karachi INC",
+    "location": "Srinagar Colony",
+    "city": "Srinagar",
+    "state": "Jammu and Kashmir",
+    "date_reported": "2026-11-20",
+    "date_inspection": "2026-11-19",
+    "authority": "Telangana Standards Authority for Food and Essential Drugs (TG SAFE)",
+    "finding": "Findings for this establishment were not itemised in the report.",
+    "finding_categories": "",
+    "action_taken": "FSSAI licence suspended",
+    "samples_collected": "",
+    "closure_status": "Not reported",
+    "verification_status": "Auto-extracted (rule-based) from news report — not reviewed",
+    "source_name": "The Hindu",
+    "source_type": "News",
+    "source_url": "https://www.thehindu.com/news/cities/Hyderabad/fssai-licences-suspended-of-two-karachi-bakery-units-in-hyderabad-four-meat-outlets-over-food-safety-violations/article71721101.ece",
+    "last_updated": "2026-12-14",
+    "evidence_excerpt": "\"The establishments include Karachi INC in Srinagar Colony, Karachi Bakery Pearl Private Limited at Gaganpahad, Watan Traders in Musheerabad, Punjab Fish Company in Secunderabad, Hi Protein on SD Road and SM SEA Corporation in Uppal.\"",
+    "incident_id": "FS-2026-0298"
   },
   {
     "incident_id": "FS-2026-0240",
