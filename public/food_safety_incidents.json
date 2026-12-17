@@ -1,5 +1,6 @@
 [
   {
+    "incident_id": "FS-2026-0306",
     "restaurant_name": "Coffea",
     "location": "",
     "city": "Jammu",
@@ -16,11 +17,11 @@
     "source_name": "Kashmir Dot Com",
     "source_type": "Other",
     "source_url": "https://kashmirdotcom.in/2026/12/15/jk-food-safety-crackdown-fssai-licences-of-beans-affairs-coffea-amritsari-kulche-hut-and-fayaz-meat-shop-suspended/",
-    "last_updated": "2026-12-16",
     "evidence_excerpt": "\"J&K food safety crackdown: FSSAI licences of Beans Affairs, Coffea, Amritsari Kulche Hut and Fayaz Meat Shop suspended – Kashmir Dot Com Contact Us About Advertise Careers Home Kashmir Jammu World Politics Opinion Business Health Contact Us No Result View\"",
-    "incident_id": "FS-2026-0306"
+    "last_updated": "2026-12-16"
   },
   {
+    "incident_id": "FS-2026-0305",
     "restaurant_name": "Beans Affairs Restaurant",
     "location": "",
     "city": "Jammu",
@@ -37,11 +38,11 @@
     "source_name": "Kashmir Dot Com",
     "source_type": "Other",
     "source_url": "https://kashmirdotcom.in/2026/12/15/jk-food-safety-crackdown-fssai-licences-of-beans-affairs-coffea-amritsari-kulche-hut-and-fayaz-meat-shop-suspended/",
-    "last_updated": "2026-12-16",
     "evidence_excerpt": "\"licences or registrations of four establishments, including Fayaz Meat Shop, Amritsari Kulche Hut, Beans Affairs Restaurant and Coffea, as part of its ongoing enforcement drive against violations of food safety regulations.\"",
-    "incident_id": "FS-2026-0305"
+    "last_updated": "2026-12-16"
   },
   {
+    "incident_id": "FS-2026-0304",
     "restaurant_name": "Amritsari Kulche Hut",
     "location": "",
     "city": "Jammu",
@@ -58,11 +59,11 @@
     "source_name": "Kashmir Dot Com",
     "source_type": "Other",
     "source_url": "https://kashmirdotcom.in/2026/12/15/jk-food-safety-crackdown-fssai-licences-of-beans-affairs-coffea-amritsari-kulche-hut-and-fayaz-meat-shop-suspended/",
-    "last_updated": "2026-12-16",
     "evidence_excerpt": "\"J&K food safety crackdown: FSSAI licences of Beans Affairs, Coffea, Amritsari Kulche Hut and Fayaz Meat Shop suspended – Kashmir Dot Com Contact Us About Advertise Careers Home Kashmir Jammu World Politics Opinion Business Health Contact Us No Result View\"",
-    "incident_id": "FS-2026-0304"
+    "last_updated": "2026-12-16"
   },
   {
+    "incident_id": "FS-2026-0303",
     "restaurant_name": "Fayaz Meat Shop",
     "location": "",
     "city": "Jammu",
@@ -79,9 +80,8 @@
     "source_name": "Kashmir Dot Com",
     "source_type": "Other",
     "source_url": "https://kashmirdotcom.in/2026/12/15/jk-food-safety-crackdown-fssai-licences-of-beans-affairs-coffea-amritsari-kulche-hut-and-fayaz-meat-shop-suspended/",
-    "last_updated": "2026-12-16",
     "evidence_excerpt": "\"food safety crackdown: FSSAI licences of Beans Affairs, Coffea, Amritsari Kulche Hut and Fayaz Meat Shop suspended – Kashmir Dot Com Contact Us About Advertise Careers Home Kashmir Jammu World Politics Opinion Business Health Contact Us No Result View All\"",
-    "incident_id": "FS-2026-0303"
+    "last_updated": "2026-12-16"
   },
   {
     "incident_id": "FS-2026-0297",
