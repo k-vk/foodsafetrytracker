@@ -435,6 +435,10 @@
     "processed": "2026-12-06",
     "records": 0
   },
+  "https://www.siasat.com/charminars-nimrah-cafe-reopens-17-days-after-food-safety-raid-3603775/": {
+    "processed": "2026-12-19",
+    "records": 5
+  },
   "https://www.siasat.com/hotel-nayaab-among-14-eateries-to-shut-after-food-safety-raid-3567659/": {
     "processed": "2026-11-01",
     "records": 2,
@@ -451,6 +455,10 @@
       "already recorded: 'Shah Ghouse Cafe'",
       "already recorded: 'Hotel Nayaab'"
     ]
+  },
+  "https://www.siasat.com/kings-family-dhaba-zam-zam-dhaba-asked-to-shut-after-food-raid-3597192/": {
+    "processed": "2026-12-19",
+    "records": 0
   },
   "https://www.siasat.com/licences-of-matam-al-yamani-madhapur-bawarchi-halted-over-food-hygiene-3582899/": {
     "processed": "2026-11-21",
