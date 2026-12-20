@@ -1,5 +1,6 @@
 [
   {
+    "incident_id": "FS-2026-0311",
     "restaurant_name": "Cafe Deccan",
     "location": "",
     "city": "Hyderabad",
@@ -16,11 +17,11 @@
     "source_name": "The Siasat Daily",
     "source_type": "Other",
     "source_url": "https://www.siasat.com/charminars-nimrah-cafe-reopens-17-days-after-food-safety-raid-3603775/",
-    "last_updated": "2026-12-19",
     "evidence_excerpt": "\"In September, Nimrah was among 12 cafes and restaurants, including Cafe Bahar, Cafe Persia and Cafe Deccan, that TG SAFE said would get improvement notices after it inspected 19 cafes and snack points in the city’s core urban region.\"",
-    "incident_id": "FS-2026-0311"
+    "last_updated": "2026-12-19"
   },
   {
+    "incident_id": "FS-2026-0310",
     "restaurant_name": "Cafe Persia",
     "location": "",
     "city": "Hyderabad",
@@ -37,11 +38,11 @@
     "source_name": "The Siasat Daily",
     "source_type": "Other",
     "source_url": "https://www.siasat.com/charminars-nimrah-cafe-reopens-17-days-after-food-safety-raid-3603775/",
-    "last_updated": "2026-12-19",
     "evidence_excerpt": "\"In September, Nimrah was among 12 cafes and restaurants, including Cafe Bahar, Cafe Persia and Cafe Deccan, that TG SAFE said would get improvement notices after it inspected 19 cafes and snack points in the city’s core urban region.\"",
-    "incident_id": "FS-2026-0310"
+    "last_updated": "2026-12-19"
   },
   {
+    "incident_id": "FS-2026-0309",
     "restaurant_name": "Cafe Bahar",
     "location": "",
     "city": "Hyderabad",
@@ -58,11 +59,11 @@
     "source_name": "The Siasat Daily",
     "source_type": "Other",
     "source_url": "https://www.siasat.com/charminars-nimrah-cafe-reopens-17-days-after-food-safety-raid-3603775/",
-    "last_updated": "2026-12-19",
     "evidence_excerpt": "\"In September, Nimrah was among 12 cafes and restaurants, including Cafe Bahar, Cafe Persia and Cafe Deccan, that TG SAFE said would get improvement notices after it inspected 19 cafes and snack points in the city’s core urban region.\"",
-    "incident_id": "FS-2026-0309"
+    "last_updated": "2026-12-19"
   },
   {
+    "incident_id": "FS-2026-0308",
     "restaurant_name": "December 18",
     "location": "",
     "city": "Hyderabad",
@@ -79,11 +80,11 @@
     "source_name": "The Siasat Daily",
     "source_type": "Other",
     "source_url": "https://www.siasat.com/charminars-nimrah-cafe-reopens-17-days-after-food-safety-raid-3603775/",
-    "last_updated": "2026-12-19",
     "evidence_excerpt": "\"Hyderabad: Nimrah Cafe and Bakery, the Irani chai landmark next to Charminar, announced it would reopen from 5 pm on Friday, December 18, after its food licence was suspended over hygiene violations on December 1.\"",
-    "incident_id": "FS-2026-0308"
+    "last_updated": "2026-12-19"
   },
   {
+    "incident_id": "FS-2026-0307",
     "restaurant_name": "Nimrah Cafe and Bakery",
     "location": "",
     "city": "Hyderabad",
@@ -100,9 +101,8 @@
     "source_name": "The Siasat Daily",
     "source_type": "Other",
     "source_url": "https://www.siasat.com/charminars-nimrah-cafe-reopens-17-days-after-food-safety-raid-3603775/",
-    "last_updated": "2026-12-19",
     "evidence_excerpt": "\"Hyderabad: Nimrah Cafe and Bakery, the Irani chai landmark next to Charminar, announced it would reopen from 5 pm on Friday, December 18, after its food licence was suspended over hygiene violations on December 1.\"",
-    "incident_id": "FS-2026-0307"
+    "last_updated": "2026-12-19"
   },
   {
     "incident_id": "FS-2026-0306",
