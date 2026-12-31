@@ -128,6 +128,19 @@
     "processed": "2026-11-26",
     "records": 0
   },
+  "https://hyderabadmail.com/hyderabad-tg-safe-food-safety-inspections-fssai-licences-suspended/": {
+    "processed": "2026-12-31",
+    "records": 11,
+    "skipped": [
+      "already recorded: 'Westin Hyderabad Mindspace'",
+      "already recorded: 'Hotel The Palace-1'",
+      "already recorded: 'GMR Family Dhaba'",
+      "already recorded: 'Amrik Singh Punjabi Dhaba'",
+      "already recorded: 'VL Kitchen'",
+      "already recorded: 'Ramdev Rajasthani Dhaba'",
+      "already recorded: 'Patnam Highway Restaurant'"
+    ]
+  },
   "https://hyderabadmail.com/taj-falaknuma-golconda-hotel-food-safety-notices/": {
     "processed": "2026-11-01",
     "records": 15
@@ -520,6 +533,10 @@
       "already recorded: 'Lawazat Hyderabad Wala Restaurant'",
       "already recorded: 'Prince Arabian Restaurant'"
     ]
+  },
+  "https://www.storyboard18.com/brand-marketing/fssai-ramps-up-scrutiny-on-fmcg-brands-and-food-safety-in-2026-ws-l-117768.htm": {
+    "processed": "2026-12-31",
+    "records": 0
   },
   "https://www.thedailyjagran.com/india/news/mumbai-fda-suspends-fssai-licences-of-karan-johar-and-malaika-aroras-restaurants-in-mumbai-over-hygiene-violations-10338757": {
     "processed": "2026-12-05",
